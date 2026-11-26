@@ -36,11 +36,12 @@ Edit the CSS in `styles.css` to use your own banner image:
 
 ```css
 .banner {
-  background-image: url('path/to/your/banner-image.jpg');
-  background-size: cover;
-  background-position: center;
+  background: url('path/to/your/banner-image.jpg') center / 100% 100% no-repeat,
+    linear-gradient(135deg, #075b8d 0%, #003e64 100%);
 }
 ```
+
+`100% 100%` stretches the entire image to fill the banner, which can distort it at some screen sizes.
 
 #### Replace Placeholder Images
 Find lines like this in `index.html`:
@@ -86,6 +87,22 @@ News items are in the `.news-grid` section. Each news card has this structure:
 ```
 
 Add more news by copying this entire block and updating dates, titles, and descriptions.
+
+#### Edit the People Section
+People are in the `#people` section of `index.html`, grouped by role. Copy an `<article class="person">` block to add someone, and replace the photo with your own (e.g. `images/people/name.jpg`; square photos work best):
+
+```html
+<article class="person">
+  <img src="images/people/name.jpg" alt="Photo of Name" width="200" height="200">
+  <div>
+    <h4>Name</h4>
+    <p class="person-role">PhD Student</p>
+    <p>Short description of the person and their research.</p>
+  </div>
+</article>
+```
+
+For people without a photo, use `<article class="person person-no-photo">` and omit the `<img>`.
 
 #### Update Navigation Menu
 Edit the menu links in the header:
