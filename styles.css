@@ -465,6 +465,44 @@ p { margin: 0 0 1rem; }
   color: #46596a;
 }
 
+/* Funding Cards */
+.funding-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.funding-card {
+  border: 1px solid #dce4e9;
+  border-radius: 4px;
+  padding: 1.5rem;
+  background: #f7f9fa;
+  transition: box-shadow 0.3s ease;
+}
+
+.funding-card:hover {
+  box-shadow: 0 2px 8px rgba(7, 91, 141, 0.1);
+}
+
+.funding-card h4 {
+  margin-top: 0;
+  color: #172b42;
+  font-size: 1.05rem;
+}
+
+.funding-card p {
+  margin-bottom: 0.6rem;
+  color: #3c5161;
+  font-size: 0.95rem;
+}
+
+.funding-card a {
+  display: inline-block;
+  font-weight: 600;
+  margin-top: 0.5rem;
+}
+
 /* Footer */
 footer {
   background: #f7f9fa;
@@ -550,6 +588,10 @@ footer {
   }
 
   .people-list {
+    grid-template-columns: 1fr;
+  }
+
+  .funding-list {
     grid-template-columns: 1fr;
   }
 }
