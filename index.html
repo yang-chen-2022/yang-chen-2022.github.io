@@ -15,10 +15,10 @@
     </div>
     <nav class="site-nav" aria-label="Main navigation">
       <a href="#overview">Home</a>
-      <a href="#research">Research</a>
-      <a href="#highlights">Highlights</a>
-      <a href="#people">People</a>
+      <a href="#highlights">Research</a>
+      <a href="#software">Software</a>
       <a href="#news">News</a>
+      <a href="#people">People</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
@@ -34,13 +34,16 @@
     <section class="overview" id="overview">
       <div class="container">
         <div class="overview-content">
+          <!--
           <div class="overview-image">
             <img src="https://via.placeholder.com/500x300?text=Research+Overview" alt="Research overview placeholder">
           </div>
+          -->
           <div class="overview-text">
             <h2>About Our Research</h2>
-            <p>Our research centres on fracture and failure in structural and functional materials. We aim to understand the mechanisms that lead to damage and how they influence the behaviour of materials and structures.</p>
-            <p>We use multiphysics and multiscale modelling alongside experimental characterisation, particularly X-ray computed tomography, to investigate material behaviour.</p>
+            <p>Led by Dr Yang Chen, our group is based in the Department of Mechanical Engineering at the University of Bath. We study fracture and failure in structural and functional materials.</p>
+            <p>We develop advanced numerical solvers based on the FFT technique, which enable large-scale simulations using using high-resolution images (Image-Based Simulation). We combine data and physics through differentiable simulations and use experimental techniques, particularly X-ray tomography.</p>
+            <p>Our work has applications in ceramic matrix composites for energy, polymer matrix composites for automotive and aerospace, solid-state batteries, and semiconductors.</p>
             <a href="#research" class="button">Learn More</a>
           </div>
         </div>
@@ -54,12 +57,42 @@
           <div class="slides-container">
             <div class="slide">
               <div class="slide-image">
-                <img src="https://via.placeholder.com/400x250?text=Composites" alt="Composites research">
+                <img src="images/highlights/2025_ccsic_paper.png" alt="Composites research">
               </div>
               <div class="slide-content">
-                <h3>Fibre-Reinforced Composites</h3>
-                <p>Fracture and failure in structural materials, including damage involving fibres, matrices and their interfaces.</p>
-                <a href="#research-detail-1" class="slide-link">View Details →</a>
+                <h3>In-situ X-ray Tomography combined with Acoustic Emission</h3>
+                <p>We use in-situ X-ray tomography, combined with advanced acoustic emission, to study damage and failure mechanisms in ceramic matrix composites.</p>
+                <a href="research/in-situ-xray-acoustic-emission.html" class="slide-link">View Details →</a>
+              </div>
+            </div>
+            <div class="slide">
+              <div class="slide-image">
+                <img src="images/highlights/2019_fft_pf.png" alt="Composites research">
+              </div>
+              <div class="slide-content">
+                <h3>fft solver for phase field fracture</h3>
+                <p>We develop efficient FFT solvers to model phase field fracture, enabling accurate prediction of damage and failure mechanisms in materials.</p>
+                <a href="research/fft-pf.html" class="slide-link">View Details →</a>
+              </div>
+            </div>
+            <div class="slide">
+              <div class="slide-image">
+                <img src="images/highlights/2023_fft_brinkman_paper.png" alt="FFT Solver for bi-porous media flow">
+              </div>
+              <div class="slide-content">
+                <h3>Efficient FFT solver for bi-porous media flow</h3>
+                <p>We develop efficient FFT solvers to model flow in bi-porous media, enabling accurate prediction of transport properties and fluid dynamics.</p>
+                <a href="research/stokes-brinkman-fft.html" class="slide-link">View Details →</a>
+              </div>
+            </div>
+            <div class="slide">
+              <div class="slide-image">
+                <img src="images/highlights/2022_fft_pfczm.png" alt="FFT Solver for PFCZM">
+              </div>
+              <div class="slide-content">
+                <h3>Efficient FFT solver for fracture in composites with interface</h3>
+                <p>We develop efficient FFT solvers to model fracture in composites with interface, enabling accurate prediction of damage and failure mechanisms.</p>
+                <a href="research/fft-pfczm.html" class="slide-link">View Details →</a>
               </div>
             </div>
             <div class="slide">
@@ -91,20 +124,82 @@
     </section>
 
     <div class="container content">
-      <section id="research" aria-labelledby="research-title">
-        <h2 id="research-title">Research Areas</h2>
-        <div class="grid">
+      <section id="news" aria-labelledby="news-title">
+        <h2 id="news-title">News & Updates</h2>
+        <div class="news-grid">
+          <article class="news-card">
+            <div class="news-date">Sep 2026</div>
+            <h3>New PhD Student Joined</h3>
+            <p>We welcome our new PhD student Anthony Ranji to the group, who will be working on fracture mechanics in semiconductor materials.</p>
+            <a href="news/202609-phd-anthony.html" class="read-more" aria-label="Read more about the new PhD student">Read More →</a>
+          </article>
+          <article class="news-card">
+            <div class="news-date">Sep 2026</div>
+            <h3>SCML2026 Conference</h3>
+            <p>Dylan Gray, Caitlin O'Hara and Lavya Ghanwat attended the International Conference on Scientific Computing and Machine Learning in Bath and presented their research.</p>
+            <a href="news/202609-scml-conference.html" class="read-more" aria-label="Read more about SCML2026">Read More →</a>
+          </article>
+          <article class="news-card">
+            <div class="news-date">Jul 2026</div>
+            <h3>Dr Birgit Jost from Fraunhofer visits Bath</h3>
+            <p>Dr Birgit Jost from Fraunhofer visited the University of Bath to discuss collaborative research on semiconductor materials.</p>
+            <a href="news/202607-birgit-jost-visit.html" class="read-more" aria-label="Read more about Dr Birgit Jost's visit to Bath">Read More →</a>
+          </article>
+          <article class="news-card">
+            <div class="news-date">Jul 2026</div>
+            <h3>Visit to Fraunhofer Institute</h3>
+            <p>Yang Chen and Anthony Ranji visited the Fraunhofer Institute to discuss collaborative research on semiconductor materials.</p>
+            <a href="news/202607-fraunhofer-visit.html" class="read-more" aria-label="Read more about the visit to Fraunhofer">Read More →</a>
+          </article>
+          <article class="news-card">
+            <div class="news-date">Jun 2026</div>
+            <h3>Attending CIMTEC conference</h3>
+            <p>Yang Chen and Kamania Akil have been attending the CIMTEC conference to present their research and discuss collaborative research on SiC-SiC composites.</p>
+            <a href="news/202606-cimtec-conference.html" class="read-more" aria-label="Read more about attending the CIMTEC conference">Read More →</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="software" aria-labelledby="software-title">
+        <h2 id="software-title">Software</h2>
+        <div class="grid software-grid">
           <article class="card">
-            <h3>Fibre-Reinforced Composites</h3>
-            <p>Fracture and failure in structural materials, including damage involving fibres, matrices and their interfaces.</p>
+            <h3>FFT solver for fracture with interface damage</h3>
+            <img class="software-image" src="images/software-placeholder.svg" alt="" width="480" height="270">
+            <h3><a href="https://github.com/yang-chen-2022/amitex_pfczm">amitex_pfczm</a></h3>
+            <p>Combines phase-field fracture with a frictional cohesive zone model.</p>
           </article>
           <article class="card">
-            <h3>Solid-State Batteries</h3>
-            <p>Damage and failure in functional materials, including the interaction of mechanical and electrochemical processes.</p>
+            <h3>Differentiable materials modelling</h3>
+            <img class="software-image" src="images/software-placeholder.svg" alt="" width="480" height="270">
+            <h3><a href="https://github.com/yang-chen-2022/diffmat">diffmat</a></h3>
+            <p>A Python codebase for differentiable materials modelling using a JAX-based FFT solver.</p>
+          </article>
+          <article class="card" id="stokes-brinkman-solvers">
+            <h3>Stokes–Brinkman FFT solvers</h3>
+            <img class="software-image" src="images/software-placeholder.svg" alt="" width="480" height="270">
+            <h3><a href="https://github.com/yang-chen-2022/amitex_brinkman">AMITEX (Fortran) version</a></h3>
+            <h3><a href="https://github.com/yang-chen-2022/fftpermeability-StokesBrinkman">Python version</a></h3>
+            <p>Solvers for predicting the flow in bi-porous media.</p>
+            <a href="research/stokes-brinkman-fft.html" class="read-more">View Details →</a>
           </article>
           <article class="card">
-            <h3>Semiconductors</h3>
-            <p>Fracture, defects and reliability in semiconductor materials and structures.</p>
+            <h3>CNN for stress and fracture in composites</h3>
+            <img class="software-image" src="images/software-placeholder.svg" alt="" width="480" height="270">
+            <h3><a href="https://github.com/yang-chen-2022/CNN_SelfAttention_CompMat">CNN_SelfAttention_CompMat</a></h3>
+            <p>Uses a convolutional neural network with self-attention to predict full-field damage in composites.</p>
+          </article>
+          <article class="card">
+            <h3>Tube unwrapping in 3D images</h3>
+            <img class="software-image" src="images/software-placeholder.svg" alt="" width="480" height="270">
+            <h3><a href="https://github.com/yang-chen-2022/tube-unwrap">tube-unwrap</a></h3>
+            <p>Digitally unwraps a tube into a cuboid within a 3D image.</p>
+          </article>
+          <article class="card">
+            <h3>Segmentation of 3D images of textile composites</h3>
+            <img class="software-image" src="images/software-placeholder.svg" alt="" width="480" height="270">
+            <h3><a href="https://github.com/yang-chen-2022/texcompseg">texcompseg</a></h3>
+            <p>Segments 3D images of textile composites using Gaussian probablistic clustering and structure-tensor method.</p>
           </article>
         </div>
       </section>
@@ -115,11 +210,11 @@
         <h3 class="people-group-title">Group Lead</h3>
         <div class="people-list">
           <article class="person">
-            <img src="images/people/placeholder.svg" alt="Photo of Yang Chen" width="200" height="200">
+            <img src="images/people/yang-chen.jpg" alt="Photo of Yang Chen" width="200" height="200">
             <div>
               <h4>Yang Chen</h4>
               <p class="person-role">Group Lead</p>
-              <p>Leads research on fracture and failure of structural and functional materials, combining multiphysics and multiscale modelling with X-ray computed tomography.</p>
+              <p>Trained engineer with a computational mechanics background and PhD in experimental characterisation of ceramic composites. Passionate about combining advanced imaging techniques with numerical simulations to understand fracture and failure in structural and functional composite materials and structures.</p>
             </div>
           </article>
         </div>
@@ -127,11 +222,11 @@
         <h3 class="people-group-title">Visiting Researchers</h3>
         <div class="people-list">
           <article class="person">
-            <img src="images/people/placeholder.svg" alt="Photo of Visiting Researcher Name" width="200" height="200">
+            <img src="images/people/placeholder.svg" alt="Photo of Dr Zhongming Li" width="200" height="200">
             <div>
-              <h4>Visiting Researcher Name</h4>
-              <p class="person-role">Visiting Researcher</p>
-              <p>Short description of the researcher and their research topic.</p>
+              <h4>Dr Zhongming Li</h4>
+              <p class="person-role">Visiting Scholar</p>
+              <p>Specialises in ceramic matrix composites, investigating manufacturing of oxide-oxide composites and in-situ characterisation of CMC processing and performance under extreme conditions. Joined October 2025.</p>
             </div>
           </article>
         </div>
@@ -139,67 +234,60 @@
         <h3 class="people-group-title">PhD Students</h3>
         <div class="people-list">
           <article class="person">
-            <img src="images/people/placeholder.svg" alt="Photo of PhD Student Name" width="200" height="200">
+            <img src="images/people/placeholder.svg" alt="Photo of Kamania Akil" width="200" height="200">
             <div>
-              <h4>PhD Student Name</h4>
+              <h4>Kamania Akil</h4>
               <p class="person-role">PhD Student</p>
-              <p>Short description of the student and their research topic.</p>
+              <p>Developing multiscale models of SiC-SiC composites for nuclear fusion applications, integrating thermal and mechanical analysis to predict material performance under extreme radiation and temperature environments. Joined September 2024.</p>
             </div>
           </article>
           <article class="person">
-            <img src="images/people/placeholder.svg" alt="Photo of PhD Student Name" width="200" height="200">
+            <img src="images/people/placeholder.svg" alt="Photo of Ran An" width="200" height="200">
             <div>
-              <h4>PhD Student Name</h4>
+              <h4>Ran An</h4>
               <p class="person-role">PhD Student</p>
-              <p>Short description of the student and their research topic.</p>
+              <p>Developing multiphysics models of solid-state batteries, investigating cathode degradation mechanisms and the influence of additive manufacturing particle shape and distribution on electrochemical and mechanical performance. Joined September 2024.</p>
             </div>
           </article>
-        </div>
-
-        <h3 class="people-group-title">Visiting Students</h3>
-        <div class="people-list">
           <article class="person">
-            <img src="images/people/placeholder.svg" alt="Photo of Visiting Student Name" width="200" height="200">
+            <img src="images/people/placeholder.svg" alt="Photo of Dylan Gray" width="200" height="200">
             <div>
-              <h4>Visiting Student Name</h4>
-              <p class="person-role">Visiting Student</p>
-              <p>Short description of the student and their research topic.</p>
+              <h4>Dylan Gray</h4>
+              <p class="person-role">PhD Student</p>
+              <p>Modelling carbon fibre reinforced polymer composites for aerospace applications, with emphasis on behaviour under cryogenic conditions and innovative fibre architectures to improve structural performance. Joined March 2025.</p>
             </div>
           </article>
-        </div>
-
-        <h3 class="people-group-title">Undergraduate Students</h3>
-        <div class="people-list">
-          <article class="person person-no-photo">
+          <article class="person">
+            <img src="images/people/placeholder.svg" alt="Photo of Anthony Ranji" width="200" height="200">
             <div>
-              <h4>Undergraduate Student Name</h4>
-              <p class="person-role">Undergraduate Student</p>
-              <p>Short description of the student and their project.</p>
+              <h4>Anthony Ranji</h4>
+              <p class="person-role">PhD Student</p>
+              <p>Investigating crack initiation and propagation mechanisms in semiconductor materials and structures, with focus on reliability and failure prediction in Back End of Line interconnect systems. Joined September 2026.</p>
             </div>
           </article>
-        </div>
-      </section>
-
-      <section id="news" aria-labelledby="news-title">
-        <h2 id="news-title">News & Updates</h2>
-        <div class="news-grid">
-          <article class="news-card">
-            <div class="news-date">Nov 2024</div>
-            <h3>New Research Project Launched</h3>
-            <p>Exciting new collaboration on composite materials degradation mechanisms and long-term performance prediction.</p>
-            <a href="#" class="read-more">Read More →</a>
+          <article class="person">
+            <img src="images/people/placeholder.svg" alt="Photo of Ann Song" width="200" height="200">
+            <div>
+              <h4>Ann Song</h4>
+              <p class="person-role">PhD Student</p>
+              <p>Developing battery models integrated with battery management systems to optimise performance, reliability, and longevity. Working under joint supervision with Dr Hao Yuan (lead supervisor). Joined September 2024.</p>
+            </div>
           </article>
-          <article class="news-card">
-            <div class="news-date">Oct 2024</div>
-            <h3>Publication in Nature Materials</h3>
-            <p>Our latest findings on solid-state battery failure mechanisms have been published in a leading journal.</p>
-            <a href="#" class="read-more">Read More →</a>
+          <article class="person">
+            <img src="images/people/placeholder.svg" alt="Photo of Caitlin O'Hara" width="200" height="200">
+            <div>
+              <h4>Caitlin O'Hara</h4>
+              <p class="person-role">PhD Student</p>
+              <p>Bridging physics-based models (Finite Element Method) with machine learning (neural networks) to accelerate simulations and discover new physical insights. Based in the Department of Mathematical Engineering under Dr Eike Mueller (lead supervisor). Joined September 2024.</p>
+            </div>
           </article>
-          <article class="news-card">
-            <div class="news-date">Sep 2024</div>
-            <h3>Conference Presentation</h3>
-            <p>Presented cutting-edge research on X-ray tomography techniques at the International Materials Conference.</p>
-            <a href="#" class="read-more">Read More →</a>
+          <article class="person">
+            <img src="images/people/placeholder.svg" alt="Photo of Lavya Ghanwat" width="200" height="200">
+            <div>
+              <h4>Lavya Ghanwat</h4>
+              <p class="person-role">PhD Student</p>
+              <p>Developing physics-informed neural networks for porous media flow, integrating physical constraints with machine learning to enhance model accuracy and interpretability in complex flow systems. Joined September 2024.</p>
+            </div>
           </article>
         </div>
       </section>

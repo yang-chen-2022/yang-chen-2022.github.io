@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An FFT phase-field and cohesive-zone framework for bulk and interface fracture in composites, including frictional interface sliding.">
+  <title>FFT Phase-Field Fracture with Cohesive Interfaces | Yang Chen</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-brand">
+      <a class="site-name" href="../index.html">Yang Chen</a>
+    </div>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="../index.html#overview">Home</a>
+      <a href="../index.html#research">Research</a>
+      <a href="../index.html#software">Software</a>
+      <a href="../index.html#news">News</a>
+      <a href="../index.html#people">People</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main" class="container content">
+    <section aria-labelledby="research-title">
+      <h1 id="research-title">FFT Phase-Field Fracture with Cohesive Interfaces</h1>
+      <img class="news-photo" src="../images/highlights/2022_fft_pfczm.png" alt="FFT phase-field and cohesive-zone modelling of fracture in composites" width="480" height="270">
+      <p>Fracture in a composite can pass through the bulk material or follow the boundaries between its constituents. We developed an FFT-based framework that combines a phase-field model for bulk fracture with cohesive composite voxels for interface and interphase fracture. This allows both types of failure to be represented within the same microstructure-based simulation.</p>
+      <p>The cohesive interface model also includes friction, so it can describe frictional sliding after debonding rather than treating an interface crack as a purely opening failure. The framework can therefore capture interacting mechanisms such as interface debonding and sliding, crack deflection, and the coalescence of interface and matrix cracks.</p>
+      <p>We applied microstructural modelling to unidirectional SiC/SiC composites to investigate how irradiation-induced swelling mismatch between fibres and matrix can create residual stresses and damage, and how these changes affect tensile properties. The model was used to examine composites with different fibre contents and porosities, connecting microstructure and swelling to their mechanical response. </a>.</p>
+      <p>The implementation of this PF-CZM FFT solver is available as <a href="https://github.com/yang-chen-2022/amitex_pfczm">amitex_pfczm</a> in the <a href="../index.html#software">Software section</a>.</p>
+      <h2>References</h2>
+      <ol>
+        <li>Chen, Y.; Marrow, J. “Effect of irradiation swelling on the mechanical properties of unidirectional SiC/SiC composites: A numerical investigation at microstructural level.” <em>Journal of Nuclear Materials</em> <strong>569</strong> (2022), 153918. <a href="https://doi.org/10.1016/j.jnucmat.2022.153918">https://doi.org/10.1016/j.jnucmat.2022.153918</a>.</li>
+        <li>Chen, Y.; Gélebart, L.; Marano, A.; Marrow, J. "FFT phase-field model combined with cohesive composite voxels for fracture of composite materials with interfaces." <em>Computational Mechanics</em> <strong>68</strong>, no. 2 (2021): 433–457. <a href="https://doi.org/10.1007/s00466-021-02041-1">https://doi.org/10.1007/s00466-021-02041-1</a>.</li>
+      </ol>
+      <a href="../index.html#highlights" class="read-more">← Back to Research Highlights</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <p>Yang Chen | Materials and Structures Research</p>
+      <a href="../index.html#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>

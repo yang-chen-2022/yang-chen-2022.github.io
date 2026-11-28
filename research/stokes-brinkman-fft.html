@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="High-performance FFT solver for Stokes–Brinkman flow in bi-porous media with Anderson acceleration.">
+  <title>Stokes–Brinkman FFT Solver | Yang Chen</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-brand">
+      <a class="site-name" href="../index.html">Yang Chen</a>
+    </div>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="../index.html#overview">Home</a>
+      <a href="../index.html#research">Research</a>
+      <a href="../index.html#software">Software</a>
+      <a href="../index.html#news">News</a>
+      <a href="../index.html#people">People</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main" class="container content">
+    <section aria-labelledby="research-title">
+      <h1 id="research-title">High-Performance Stokes–Brinkman FFT Solver</h1>
+      <img class="news-photo" src="../images/highlights/2023_fft_brinkman_paper.png" alt="FFT solver for Stokes-Brinkman flow in bi-porous media" width="480" height="270">
+      <p>Flow in porous and bi-porous materials is essential to understand in many applications, from filtration to geomechanics. The Stokes–Brinkman equation describes flow in regions with different permeabilities, making it ideal for materials with discrete porous phases. However, solving these equations over large, complex microstructures requires computational efficiency.</p>
+      <p>We developed an FFT-based solver for the Stokes–Brinkman system that leverages the fast Fourier transform to compute flow fields efficiently from high-resolution material images. The key innovation is the integration of Anderson acceleration, an advanced iterative technique that dramatically reduces convergence time. This approach enables large-scale computational homogenization—predicting effective flow properties directly from detailed microstructural information without conventional upscaling assumptions.</p>
+      <p>The solver is available in both Fortran (AMITEX) and Python versions, making it accessible to researchers and practitioners with different computational preferences. By combining FFT efficiency with Anderson acceleration, this work demonstrates how mathematical innovation can unlock the analysis of complex multiphase flow problems in realistic material geometries at practical computational cost.</p>
+      <h2>Reference</h2>
+      <p>Chen, Y. "High‐performance computational homogenization of Stokes–Brinkman flow with an Anderson‐accelerated FFT method." <em>International Journal for Numerical Methods in Fluids</em> <strong>95</strong>, no. 9 (2023): 1441–1467. <a href="https://doi.org/10.1002/fld.5199">https://doi.org/10.1002/fld.5199</a>.</p>
+      <a href="../index.html#stokes-brinkman-solvers" class="read-more">View the Stokes–Brinkman FFT solvers in Software →</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <p>Yang Chen | Materials and Structures Research</p>
+      <a href="../index.html#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>

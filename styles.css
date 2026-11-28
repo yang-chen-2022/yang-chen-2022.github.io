@@ -96,7 +96,7 @@ p { margin: 0 0 1rem; }
 
 .banner-subtitle {
   color: #e8f1f7;
-  font-size: 1.3rem;
+  font-size: 1.8rem;
   margin: 0;
 }
 
@@ -126,12 +126,17 @@ p { margin: 0 0 1rem; }
   border-radius: 8px;
 }
 
+.overview-text:only-child {
+  grid-column: 1 / -1;
+}
+
 .overview-text h2 {
   color: #172b42;
 }
 
 .overview-text p {
   color: #3c5161;
+  font-size: 1.2rem;
 }
 
 /* Research Highlights / Slider */
@@ -302,6 +307,14 @@ p { margin: 0 0 1rem; }
   margin-bottom: 1rem;
 }
 
+.news-photo {
+  display: block;
+  width: min(100%, 780px);
+  height: auto;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
 .read-more {
   color: #075b8d;
   font-weight: 600;
@@ -364,6 +377,35 @@ p { margin: 0 0 1rem; }
 .card p {
   color: #46596a;
   margin-bottom: 0;
+}
+
+.software-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.software-grid h3 {
+  overflow-wrap: anywhere;
+}
+
+.software-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 0.8rem;
+}
+
+.software-variants {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.software-variants figure {
+  margin: 0;
 }
 
 /* People */
